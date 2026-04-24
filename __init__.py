@@ -1,0 +1,1 @@
+"""Scratch chess AI project."""

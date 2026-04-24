@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+.venv/
+venv/
+env/
+
+*.log
+
+# Downloaded source data can be recreated with setup_1500.py.
+data/*.pgn
+data/*.pgn.zst
+data/*.csv.zst
+data/*.jsonl.zst
+
+# Keep generated playable assets tracked:
+!data/opening_book.json
+!models/value_model.keras
